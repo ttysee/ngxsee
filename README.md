@@ -275,7 +275,7 @@ service on a Linux server and change nothing unless you say so. Each tool
 answers one question, reads by default, runs no background service and makes
 no network connections of its own.
 
-See also: [wgsee](https://github.com/ttysee/wgsee) (WireGuard) · [ngxsee](https://github.com/ttysee/ngxsee) (nginx) · [ttysee.de](https://ttysee.de)
+All ttysee tools: [ttysee.de](https://ttysee.de) · [github.com/ttysee](https://github.com/ttysee)
 
 ## License
 
