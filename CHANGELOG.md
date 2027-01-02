@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.2.0
 
 - `--manage` (`-m`, and `-dm` for Docker): enable a site from `sites-available` (`e`), disable the selected site (`d`, type its name to confirm), run `nginx -t` (`t`) and reload nginx (`R`). ngxsee never edits a file: it only creates and removes links in `sites-enabled`. After each change `nginx -t` runs and a refused change is undone; nginx is reloaded only after you say yes (`systemctl reload nginx` or `nginx -s reload`, `docker exec … nginx -s reload` in Docker). The directory is locked against a second ngxsee, and a dropped SSH session does not stop a change half way. Without `--manage` nothing changed: the keys do not exist and nothing is run.
 - *Events* panel: sites added or gone, certificates renewed, replaced or unreadable, files read or no longer read, and your own changes, since ngxsee started. Kept in memory only.
